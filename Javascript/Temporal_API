@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>JavaScript Temporal API</title>
+  <link rel="stylesheet" href="Temporal_API.css">
+</head>
+<body>
+
+  <h1>JavaScript Temporal API</h1>
+
+  <div class="box">
+    <h2>Current Zoned DateTime</h2>
+    <p id="zonedNow"></p>
+  </div>
+
+  <div class="box">
+    <h2>Plain Date</h2>
+    <p id="plainDate"></p>
+  </div>
+
+  <div class="box">
+    <h2>Add Days</h2>
+    <p id="addDays"></p>
+  </div>
+
+  <script src="Temporal_API.js"></script>
+
+</body>
+</html>
